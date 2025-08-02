@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# OS generated files
+Thumbs.db
+
+# Environment files
+.env
+
+# Reports
+/reports/
+
+# Exclude sensitive config (if any)
+# src/main/resources/application-local.properties
+
