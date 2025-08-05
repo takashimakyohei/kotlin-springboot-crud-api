@@ -8,7 +8,7 @@
 ### 1. リポジトリをクローン
 ```
 git clone <このリポジトリのURL>
-cd demo
+cd kotlin-springboot-crud-api
 ```
 
 ### 2. Dockerコンテナのビルド＆起動
